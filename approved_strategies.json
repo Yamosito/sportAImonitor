@@ -1,0 +1,92 @@
+[
+  {
+    "id": "FB_YELLOWS_O35",
+    "sport": "football",
+    "name": "Футбол: ЖК ТБ 3.5 (суммарные ср. фолы >= 26.5 и ЖК команд >= 4.4)",
+    "sample_size": 3919,
+    "win_rate": 72.31,
+    "avg_market_odd": 1.55,
+    "base_win_rate": 72.31
+  },
+  {
+    "id": "FB_GOALS_O15",
+    "sport": "football",
+    "name": "Футбол: Голы ТБ 1.5 (атакующие команды + линия на ТБ 2.5 <= 1.72)",
+    "sample_size": 3013,
+    "win_rate": 84.07,
+    "avg_market_odd": 1.3,
+    "base_win_rate": 84.07
+  },
+  {
+    "id": "FB_HOME_ITB15",
+    "sport": "football",
+    "name": "Футбол: ИТБ1 1.5 (дом. фаворит кэф <= 1.45 забивает >= 2.0, гости пропускают >= 1.5)",
+    "sample_size": 929,
+    "win_rate": 75.89,
+    "avg_market_odd": 1.52,
+    "base_win_rate": 75.89
+  },
+  {
+    "id": "FB_ELO_HOME_1X",
+    "sport": "football",
+    "name": "Футбол: 1Х (Хозяева не проиграют при перевесе Elo >= 120 и кэфе П1 <= 1.65)",
+    "sample_size": 2008,
+    "win_rate": 88.4,
+    "avg_market_odd": 1.25,
+    "base_win_rate": 88.4
+  },
+  {
+    "id": "NHL_GOALS_O45",
+    "sport": "hockey",
+    "name": "Хоккей (НХЛ): Тотал голов Б 4.5 (суммарный ср. тотал команд >= 6.3 за 10 игр)",
+    "sample_size": 536,
+    "win_rate": 72.2,
+    "avg_market_odd": 1.44,
+    "base_win_rate": 72.2
+  },
+  {
+    "id": "NHL_GOALS_O50",
+    "sport": "hockey",
+    "name": "Хоккей (НХЛ): Тотал голов Б 5.0 (суммарный ср. тотал команд >= 6.8 за 10 игр)",
+    "sample_size": 311,
+    "win_rate": 71.38,
+    "avg_market_odd": 1.56,
+    "base_win_rate": 71.38
+  },
+  {
+    "id": "TEN_ELO_FAV_WIN",
+    "sport": "tennis",
+    "name": "Теннис (ATP): Победа фаворита (разница покрытийного Elo >= 150)",
+    "sample_size": 422,
+    "win_rate": 80.09,
+    "avg_market_odd": 1.38,
+    "base_win_rate": 80.09
+  },
+  {
+    "id": "TEN_FAV_SET1_WIN",
+    "sport": "tennis",
+    "name": "Теннис (ATP): Победа фаворита в 1-м сете (Elo >= 140 + 1-й сет >= 72%)",
+    "sample_size": 223,
+    "win_rate": 76.23,
+    "avg_market_odd": 1.48,
+    "base_win_rate": 76.23
+  },
+  {
+    "id": "TEN_FAST_OVER_195",
+    "sport": "tennis",
+    "name": "Теннис (ATP): Тотал геймов Б 19.5 (Хард/Трава + ср. удержание подачи >= 81%)",
+    "sample_size": 1554,
+    "win_rate": 72.84,
+    "avg_market_odd": 1.42,
+    "base_win_rate": 72.84
+  },
+  {
+    "id": "FB_CORNERS_O85",
+    "sport": "football",
+    "name": "Угловые ТБ 8.5",
+    "sample_size": 1083,
+    "win_rate": 68.98,
+    "avg_market_odd": 1.5,
+    "base_win_rate": 68.98
+  }
+]

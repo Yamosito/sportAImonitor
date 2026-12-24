@@ -1,0 +1,2704 @@
+{
+  "АДО Ден Хааг": {
+    "aliases": [
+      "АДО Ден Хааг",
+      "ADO Den Haag"
+    ],
+    "logo_url": "",
+    "name_ru": "АДО Ден Хааг",
+    "sport": "football"
+  },
+  "АЗ Алкмар": {
+    "aliases": [
+      "АЗ Алкмар",
+      "AZ Alkmaar"
+    ],
+    "logo_url": "",
+    "name_ru": "АЗ Алкмар",
+    "sport": "football"
+  },
+  "Авангард": {
+    "aliases": [
+      "Авангард",
+      "Авангард Омск"
+    ],
+    "logo_url": "",
+    "name_ru": "Авангард",
+    "sport": "hockey"
+  },
+  "Автомобилист": {
+    "aliases": [
+      "Автомобилист",
+      "Автомобилист Екатеринбург"
+    ],
+    "logo_url": "",
+    "name_ru": "Автомобилист",
+    "sport": "hockey"
+  },
+  "Адмирал": {
+    "aliases": [
+      "Адмирал",
+      "Адмирал Владивосток"
+    ],
+    "logo_url": "",
+    "name_ru": "Адмирал",
+    "sport": "hockey"
+  },
+  "Айлендерс": {
+    "aliases": [
+      "Айлендерс",
+      "NYI",
+      "New York Islanders"
+    ],
+    "logo_url": "",
+    "name_ru": "Айлендерс",
+    "sport": "hockey"
+  },
+  "Айнтрахт Франкфурт": {
+    "aliases": [
+      "Айнтрахт Франкфурт",
+      "Айнтрахт Ф",
+      "Eintracht Frankfurt",
+      "Ein Frankfurt",
+      "Frankfurt"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "name_ru": "Айнтрахт Франкфурт",
+    "sport": "football"
+  },
+  "Академику Визеу": {
+    "aliases": [
+      "Академику Визеу",
+      "Academico Viseu",
+      "Académico de Viseu"
+    ],
+    "logo_url": "",
+    "name_ru": "Академику Визеу",
+    "sport": "football"
+  },
+  "Алавес": {
+    "aliases": [
+      "Алавес",
+      "Alaves",
+      "Deportivo Alavés",
+      "Deportivo Alaves",
+      "Alavés",
+      "алавéс",
+      "алавeс"
+    ],
+    "logo_url": "",
+    "name_ru": "Алавес",
+    "sport": "football"
+  },
+  "Алекс де Минор": {
+    "aliases": [
+      "Алекс де Минор",
+      "Alex de Minaur"
+    ],
+    "logo_url": "",
+    "name_ru": "Алекс де Минор",
+    "sport": "football"
+  },
+  "Александр Бублик": {
+    "aliases": [
+      "Александр Бублик",
+      "Alexander Bublik"
+    ],
+    "logo_url": "",
+    "name_ru": "Александр Бублик",
+    "sport": "football"
+  },
+  "Александр Зверев": {
+    "aliases": [
+      "Александр Зверев",
+      "Alexander Zverev"
+    ],
+    "logo_url": "",
+    "name_ru": "Александр Зверев",
+    "sport": "football"
+  },
+  "Альмерия": {
+    "aliases": [
+      "Альмерия",
+      "Almeria"
+    ],
+    "logo_url": "",
+    "name_ru": "Альмерия",
+    "sport": "football"
+  },
+  "Амур": {
+    "aliases": [
+      "Амур",
+      "Амур Хабаровск"
+    ],
+    "logo_url": "",
+    "name_ru": "Амур",
+    "sport": "hockey"
+  },
+  "Анахайм": {
+    "aliases": [
+      "Анахайм",
+      "ANA",
+      "Anaheim Ducks"
+    ],
+    "logo_url": "",
+    "name_ru": "Анахайм",
+    "sport": "hockey"
+  },
+  "Анахайм Дакс": {
+    "aliases": [
+      "Анахайм Дакс",
+      "ANA",
+      "Anaheim Ducks",
+      "анахеим дукс"
+    ],
+    "logo_url": "",
+    "name_ru": "Анахайм Дакс",
+    "sport": "hockey"
+  },
+  "Андрей Рублёв": {
+    "aliases": [
+      "Андрей Рублёв",
+      "Andrey Rublev"
+    ],
+    "logo_url": "",
+    "name_ru": "Андрей Рублёв",
+    "sport": "football"
+  },
+  "Анже": {
+    "aliases": [
+      "Анже",
+      "Angers"
+    ],
+    "logo_url": "",
+    "name_ru": "Анже",
+    "sport": "football"
+  },
+  "Арина Соболенко": {
+    "aliases": [
+      "Арина Соболенко",
+      "Aryna Sabalenka"
+    ],
+    "logo_url": "",
+    "name_ru": "Арина Соболенко",
+    "sport": "tennis"
+  },
+  "Арсенал": {
+    "aliases": [
+      "Арсенал",
+      "Arsenal"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "name_ru": "Арсенал",
+    "sport": "football"
+  },
+  "Артюр Фис": {
+    "aliases": [
+      "Артюр Фис",
+      "Arthur Fils"
+    ],
+    "logo_url": "",
+    "name_ru": "Артюр Фис",
+    "sport": "football"
+  },
+  "Аслан Карацев": {
+    "aliases": [
+      "Аслан Карацев",
+      "Aslan Karatsev"
+    ],
+    "logo_url": "",
+    "name_ru": "Аслан Карацев",
+    "sport": "football"
+  },
+  "Астон Вилла": {
+    "aliases": [
+      "Астон Вилла",
+      "Aston Villa"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "name_ru": "Астон Вилла",
+    "sport": "football"
+  },
+  "Аталанта": {
+    "aliases": [
+      "Аталанта",
+      "Atalanta",
+      "Atalanta BC",
+      "аталанта бк"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+    "name_ru": "Аталанта",
+    "sport": "football"
+  },
+  "Атлетик Бильбао": {
+    "aliases": [
+      "Атлетик Бильбао",
+      "Athletic Club",
+      "Ath Bilbao",
+      "Athletic",
+      "Athletic Bilbao",
+      "атлетик билбао"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "name_ru": "Атлетик Бильбао",
+    "sport": "football"
+  },
+  "Атлетико Мадрид": {
+    "aliases": [
+      "Атлетико Мадрид",
+      "Атлетико",
+      "Atletico Madrid",
+      "Ath Madrid",
+      "Atlético",
+      "Atlético Madrid",
+      "атлéтико мадрид",
+      "атлeтико мадрид"
+    ],
+    "logo_url": "",
+    "name_ru": "Атлетико Мадрид",
+    "sport": "football"
+  },
+  "Аугсбург": {
+    "aliases": [
+      "Аугсбург",
+      "Augsburg",
+      "FC Augsburg"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "name_ru": "Аугсбург",
+    "sport": "football"
+  },
+  "Аякс": {
+    "aliases": [
+      "Аякс",
+      "Ajax",
+      "AFC Ajax"
+    ],
+    "logo_url": "",
+    "name_ru": "Аякс",
+    "sport": "football"
+  },
+  "Бавария": {
+    "aliases": [
+      "Бавария",
+      "Bayern Munich",
+      "FC Bayern München"
+    ],
+    "logo_url": "",
+    "name_ru": "Бавария",
+    "sport": "football"
+  },
+  "Байер Леверкузен": {
+    "aliases": [
+      "Байер Леверкузен",
+      "Байер",
+      "Bayer Leverkusen",
+      "Bayer 04 Leverkusen",
+      "Leverkusen"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "name_ru": "Байер Леверкузен",
+    "sport": "football"
+  },
+  "Барселона": {
+    "aliases": [
+      "Барселона",
+      "Barcelona",
+      "FC Barcelona"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "name_ru": "Барселона",
+    "sport": "football"
+  },
+  "Барыс": {
+    "aliases": [
+      "Барыс",
+      "Барыс Астана"
+    ],
+    "logo_url": "",
+    "name_ru": "Барыс",
+    "sport": "hockey"
+  },
+  "Баффало": {
+    "aliases": [
+      "Баффало",
+      "BUF",
+      "Buffalo Sabres"
+    ],
+    "logo_url": "",
+    "name_ru": "Баффало",
+    "sport": "hockey"
+  },
+  "Бен Шелтон": {
+    "aliases": [
+      "Бен Шелтон",
+      "Ben Shelton"
+    ],
+    "logo_url": "",
+    "name_ru": "Бен Шелтон",
+    "sport": "football"
+  },
+  "Бенфика": {
+    "aliases": [
+      "Бенфика",
+      "Benfica"
+    ],
+    "logo_url": "",
+    "name_ru": "Бенфика",
+    "sport": "football"
+  },
+  "Бетис": {
+    "aliases": [
+      "Бетис",
+      "Real Betis",
+      "Betis"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "name_ru": "Бетис",
+    "sport": "football"
+  },
+  "Бирмингем Сити": {
+    "aliases": [
+      "Бирмингем Сити",
+      "Birmingham City"
+    ],
+    "logo_url": "",
+    "name_ru": "Бирмингем Сити",
+    "sport": "football"
+  },
+  "Блэкберн Роверс": {
+    "aliases": [
+      "Блэкберн Роверс",
+      "Blackburn Rovers"
+    ],
+    "logo_url": "",
+    "name_ru": "Блэкберн Роверс",
+    "sport": "football"
+  },
+  "Болонья": {
+    "aliases": [
+      "Болонья",
+      "Bologna"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+    "name_ru": "Болонья",
+    "sport": "football"
+  },
+  "Болтон Уондерерс": {
+    "aliases": [
+      "Болтон Уондерерс",
+      "Bolton Wanderers"
+    ],
+    "logo_url": "",
+    "name_ru": "Болтон Уондерерс",
+    "sport": "football"
+  },
+  "Борнмут": {
+    "aliases": [
+      "Борнмут",
+      "Bournemouth",
+      "AFC Bournemouth"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "name_ru": "Борнмут",
+    "sport": "football"
+  },
+  "Боруссия Дортмунд": {
+    "aliases": [
+      "Боруссия Дортмунд",
+      "Боруссия Д",
+      "Borussia Dortmund",
+      "Dortmund"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "name_ru": "Боруссия Дортмунд",
+    "sport": "football"
+  },
+  "Боруссия Мёнхенгладбах": {
+    "aliases": [
+      "Боруссия Мёнхенгладбах",
+      "Borussia Monchengladbach",
+      "Borussia Mönchengladbach",
+      "M'gladbach",
+      "Gladbach",
+      "Borussia M'gladbach",
+      "Боруссиа М'Гладбач"
+    ],
+    "logo_url": "",
+    "name_ru": "Боруссия Мёнхенгладбах",
+    "sport": "football"
+  },
+  "Бостон": {
+    "aliases": [
+      "Бостон",
+      "BOS",
+      "Boston Bruins"
+    ],
+    "logo_url": "",
+    "name_ru": "Бостон",
+    "sport": "hockey"
+  },
+  "Бохум": {
+    "aliases": [
+      "Бохум",
+      "Bochum"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/121.png",
+    "name_ru": "Бохум",
+    "sport": "football"
+  },
+  "Брага": {
+    "aliases": [
+      "Брага",
+      "Braga",
+      "SC Braga"
+    ],
+    "logo_url": "",
+    "name_ru": "Брага",
+    "sport": "football"
+  },
+  "Брайтон": {
+    "aliases": [
+      "Брайтон",
+      "Brighton",
+      "Brighton and Hove Albion",
+      "Brighton & Hove Albion"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "name_ru": "Брайтон",
+    "sport": "football"
+  },
+  "Брентфорд": {
+    "aliases": [
+      "Брентфорд",
+      "Brentford"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "name_ru": "Брентфорд",
+    "sport": "football"
+  },
+  "Брест": {
+    "aliases": [
+      "Брест",
+      "Brest"
+    ],
+    "logo_url": "",
+    "name_ru": "Брест",
+    "sport": "football"
+  },
+  "Бристоль Сити": {
+    "aliases": [
+      "Бристоль Сити",
+      "Bristol City"
+    ],
+    "logo_url": "",
+    "name_ru": "Бристоль Сити",
+    "sport": "football"
+  },
+  "Брюгге": {
+    "aliases": [
+      "Брюгге",
+      "Club Brugge"
+    ],
+    "logo_url": "",
+    "name_ru": "Брюгге",
+    "sport": "football"
+  },
+  "Бёрнли": {
+    "aliases": [
+      "Бёрнли",
+      "Burnley"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+    "name_ru": "Бёрнли",
+    "sport": "football"
+  },
+  "Валенсия": {
+    "aliases": [
+      "Валенсия",
+      "Valencia",
+      "Valencia CF"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "name_ru": "Валенсия",
+    "sport": "football"
+  },
+  "Вальядолид": {
+    "aliases": [
+      "Вальядолид",
+      "Valladolid"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
+    "name_ru": "Вальядолид",
+    "sport": "football"
+  },
+  "Ванкувер": {
+    "aliases": [
+      "Ванкувер",
+      "VAN",
+      "Vancouver Canucks"
+    ],
+    "logo_url": "",
+    "name_ru": "Ванкувер",
+    "sport": "hockey"
+  },
+  "Вашингтон": {
+    "aliases": [
+      "Вашингтон",
+      "WSH",
+      "Washington Capitals"
+    ],
+    "logo_url": "",
+    "name_ru": "Вашингтон",
+    "sport": "hockey"
+  },
+  "Вегас": {
+    "aliases": [
+      "Вегас",
+      "VGK",
+      "Vegas Golden Knights"
+    ],
+    "logo_url": "",
+    "name_ru": "Вегас",
+    "sport": "hockey"
+  },
+  "Венеция": {
+    "aliases": [
+      "Венеция",
+      "Venezia"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+    "name_ru": "Венеция",
+    "sport": "football"
+  },
+  "Вердер Бремен": {
+    "aliases": [
+      "Вердер Бремен",
+      "Вердер",
+      "Werder Bremen",
+      "SV Werder Bremen"
+    ],
+    "logo_url": "",
+    "name_ru": "Вердер Бремен",
+    "sport": "football"
+  },
+  "Верона": {
+    "aliases": [
+      "Верона",
+      "Verona"
+    ],
+    "logo_url": "",
+    "name_ru": "Верона",
+    "sport": "football"
+  },
+  "Вест Бромвич": {
+    "aliases": [
+      "Вест Бромвич",
+      "West Bromwich Albion",
+      "West Brom"
+    ],
+    "logo_url": "",
+    "name_ru": "Вест Бромвич",
+    "sport": "football"
+  },
+  "Вест Хэм": {
+    "aliases": [
+      "Вест Хэм",
+      "West Ham",
+      "West Ham United"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+    "name_ru": "Вест Хэм",
+    "sport": "football"
+  },
+  "Виллем II": {
+    "aliases": [
+      "Виллем II",
+      "Willem II Tilburg"
+    ],
+    "logo_url": "",
+    "name_ru": "Виллем II",
+    "sport": "football"
+  },
+  "Вильярреал": {
+    "aliases": [
+      "Вильярреал",
+      "Villarreal",
+      "Villarreal CF"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "name_ru": "Вильярреал",
+    "sport": "football"
+  },
+  "Виннипег": {
+    "aliases": [
+      "Виннипег",
+      "WPG",
+      "Winnipeg Jets"
+    ],
+    "logo_url": "",
+    "name_ru": "Виннипег",
+    "sport": "hockey"
+  },
+  "Виннипег Джетс": {
+    "aliases": [
+      "Виннипег Джетс",
+      "WPG",
+      "Winnipeg Jets",
+      "виннипег джец"
+    ],
+    "logo_url": "",
+    "name_ru": "Виннипег Джетс",
+    "sport": "hockey"
+  },
+  "Вольфсбург": {
+    "aliases": [
+      "Вольфсбург",
+      "Wolfsburg",
+      "VfL Wolfsburg"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/138.png",
+    "name_ru": "Вольфсбург",
+    "sport": "football"
+  },
+  "Вулверхэмптон": {
+    "aliases": [
+      "Вулверхэмптон",
+      "Wolves",
+      "Wolverhampton",
+      "Wolverhampton Wanderers"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+    "name_ru": "Вулверхэмптон",
+    "sport": "football"
+  },
+  "Гавр": {
+    "aliases": [
+      "Гавр",
+      "Le Havre"
+    ],
+    "logo_url": "",
+    "name_ru": "Гавр",
+    "sport": "football"
+  },
+  "Галатасарай": {
+    "aliases": [
+      "Галатасарай",
+      "Galatasaray"
+    ],
+    "logo_url": "",
+    "name_ru": "Галатасарай",
+    "sport": "football"
+  },
+  "Гамбург": {
+    "aliases": [
+      "Гамбург",
+      "Hamburg",
+      "Hamburger SV"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "name_ru": "Гамбург",
+    "sport": "football"
+  },
+  "Гранада": {
+    "aliases": [
+      "Гранада",
+      "Granada"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+    "name_ru": "Гранада",
+    "sport": "football"
+  },
+  "Григор Димитров": {
+    "aliases": [
+      "Григор Димитров",
+      "Grigor Dimitrov"
+    ],
+    "logo_url": "",
+    "name_ru": "Григор Димитров",
+    "sport": "football"
+  },
+  "Гронинген": {
+    "aliases": [
+      "Гронинген",
+      "FC Groningen"
+    ],
+    "logo_url": "",
+    "name_ru": "Гронинген",
+    "sport": "football"
+  },
+  "Даллас": {
+    "aliases": [
+      "Даллас",
+      "DAL",
+      "Dallas Stars"
+    ],
+    "logo_url": "",
+    "name_ru": "Даллас",
+    "sport": "hockey"
+  },
+  "Даниил Медведев": {
+    "aliases": [
+      "Даниил Медведев",
+      "Daniil Medvedev"
+    ],
+    "logo_url": "",
+    "name_ru": "Даниил Медведев",
+    "sport": "football"
+  },
+  "Дармштадт": {
+    "aliases": [
+      "Дармштадт",
+      "Darmstadt"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3812.png",
+    "name_ru": "Дармштадт",
+    "sport": "football"
+  },
+  "Депортиво": {
+    "aliases": [
+      "Депортиво",
+      "Deportivo"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "name_ru": "Депортиво",
+    "sport": "football"
+  },
+  "Депортиво Ла-Корунья": {
+    "aliases": [
+      "Депортиво Ла-Корунья",
+      "Deportivo La Coruña",
+      "Deportivo de A Coruña",
+      "депортиво ла коруñа",
+      "депортиво ла коруnа",
+      "Депортиво Де А Коруñа"
+    ],
+    "logo_url": "",
+    "name_ru": "Депортиво Ла-Корунья",
+    "sport": "football"
+  },
+  "Дерби Каунти": {
+    "aliases": [
+      "Дерби Каунти",
+      "Derby County"
+    ],
+    "logo_url": "",
+    "name_ru": "Дерби Каунти",
+    "sport": "football"
+  },
+  "Детройт": {
+    "aliases": [
+      "Детройт",
+      "DET",
+      "Detroit Red Wings"
+    ],
+    "logo_url": "",
+    "name_ru": "Детройт",
+    "sport": "hockey"
+  },
+  "Детройт Ред Уингз": {
+    "aliases": [
+      "Детройт Ред Уингз",
+      "DET",
+      "Detroit Red Wings",
+      "детроит ред вингс"
+    ],
+    "logo_url": "",
+    "name_ru": "Детройт Ред Уингз",
+    "sport": "hockey"
+  },
+  "Джек Дрейпер": {
+    "aliases": [
+      "Джек Дрейпер",
+      "Jack Draper"
+    ],
+    "logo_url": "",
+    "name_ru": "Джек Дрейпер",
+    "sport": "football"
+  },
+  "Дженоа": {
+    "aliases": [
+      "Дженоа",
+      "Genoa"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+    "name_ru": "Дженоа",
+    "sport": "football"
+  },
+  "Динамо Минск": {
+    "aliases": [
+      "Динамо Минск",
+      "Динамо Мн",
+      "ХК Динамо Минск"
+    ],
+    "logo_url": "",
+    "name_ru": "Динамо Минск",
+    "sport": "hockey"
+  },
+  "Динамо Москва": {
+    "aliases": [
+      "Динамо Москва",
+      "Динамо М",
+      "ХК Динамо Москва"
+    ],
+    "logo_url": "",
+    "name_ru": "Динамо Москва",
+    "sport": "hockey"
+  },
+  "Жирона": {
+    "aliases": [
+      "Жирона",
+      "Girona"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+    "name_ru": "Жирона",
+    "sport": "football"
+  },
+  "Зволле": {
+    "aliases": [
+      "Зволле",
+      "PEC Zwolle",
+      "Пек Зволле"
+    ],
+    "logo_url": "",
+    "name_ru": "Зволле",
+    "sport": "football"
+  },
+  "Ига Швёнтек": {
+    "aliases": [
+      "Ига Швёнтек",
+      "Iga Swiatek",
+      "Iga Świątek"
+    ],
+    "logo_url": "",
+    "name_ru": "Ига Швёнтек",
+    "sport": "tennis"
+  },
+  "Интер": {
+    "aliases": [
+      "Интер",
+      "Inter",
+      "Inter Milan"
+    ],
+    "logo_url": "",
+    "name_ru": "Интер",
+    "sport": "football"
+  },
+  "Интер Милан": {
+    "aliases": [
+      "Интер Милан",
+      "Интер",
+      "Inter",
+      "Inter Milan",
+      "FC Internazionale Milano"
+    ],
+    "logo_url": "",
+    "name_ru": "Интер Милан",
+    "sport": "football"
+  },
+  "Ипсвич": {
+    "aliases": [
+      "Ипсвич",
+      "Ipswich",
+      "Ipswich Town"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "name_ru": "Ипсвич",
+    "sport": "football"
+  },
+  "Иржи Легечка": {
+    "aliases": [
+      "Иржи Легечка",
+      "Jiri Lehecka"
+    ],
+    "logo_url": "",
+    "name_ru": "Иржи Легечка",
+    "sport": "football"
+  },
+  "КПР": {
+    "aliases": [
+      "КПР",
+      "QPR",
+      "Queens Park Rangers"
+    ],
+    "logo_url": "",
+    "name_ru": "КПР",
+    "sport": "football"
+  },
+  "Кадис": {
+    "aliases": [
+      "Кадис",
+      "Cadiz"
+    ],
+    "logo_url": "",
+    "name_ru": "Кадис",
+    "sport": "football"
+  },
+  "Калгари": {
+    "aliases": [
+      "Калгари",
+      "CGY",
+      "Calgary Flames"
+    ],
+    "logo_url": "",
+    "name_ru": "Калгари",
+    "sport": "hockey"
+  },
+  "Кальяри": {
+    "aliases": [
+      "Кальяри",
+      "Cagliari"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+    "name_ru": "Кальяри",
+    "sport": "football"
+  },
+  "Камбюр": {
+    "aliases": [
+      "Камбюр",
+      "SC Cambuur"
+    ],
+    "logo_url": "",
+    "name_ru": "Камбюр",
+    "sport": "football"
+  },
+  "Кардифф Сити": {
+    "aliases": [
+      "Кардифф Сити",
+      "Cardiff City"
+    ],
+    "logo_url": "",
+    "name_ru": "Кардифф Сити",
+    "sport": "football"
+  },
+  "Карен Хачанов": {
+    "aliases": [
+      "Карен Хачанов",
+      "Karen Khachanov"
+    ],
+    "logo_url": "",
+    "name_ru": "Карен Хачанов",
+    "sport": "football"
+  },
+  "Карлос Алькарас": {
+    "aliases": [
+      "Карлос Алькарас",
+      "Carlos Alcaraz"
+    ],
+    "logo_url": "",
+    "name_ru": "Карлос Алькарас",
+    "sport": "football"
+  },
+  "Каролина": {
+    "aliases": [
+      "Каролина",
+      "CAR",
+      "Carolina Hurricanes"
+    ],
+    "logo_url": "",
+    "name_ru": "Каролина",
+    "sport": "hockey"
+  },
+  "Каспер Рууд": {
+    "aliases": [
+      "Каспер Рууд",
+      "Casper Ruud"
+    ],
+    "logo_url": "",
+    "name_ru": "Каспер Рууд",
+    "sport": "football"
+  },
+  "Клермон": {
+    "aliases": [
+      "Клермон",
+      "Clermont"
+    ],
+    "logo_url": "",
+    "name_ru": "Клермон",
+    "sport": "football"
+  },
+  "Ковентри": {
+    "aliases": [
+      "Ковентри",
+      "Coventry"
+    ],
+    "logo_url": "",
+    "name_ru": "Ковентри",
+    "sport": "football"
+  },
+  "Ковентри Сити": {
+    "aliases": [
+      "Ковентри Сити",
+      "Coventry City",
+      "ковентри кити",
+      "ковентрй китй"
+    ],
+    "logo_url": "",
+    "name_ru": "Ковентри Сити",
+    "sport": "football"
+  },
+  "Коламбус": {
+    "aliases": [
+      "Коламбус",
+      "CBJ",
+      "Columbus Blue Jackets"
+    ],
+    "logo_url": "",
+    "name_ru": "Коламбус",
+    "sport": "hockey"
+  },
+  "Колорадо": {
+    "aliases": [
+      "Колорадо",
+      "COL",
+      "Colorado Avalanche"
+    ],
+    "logo_url": "",
+    "name_ru": "Колорадо",
+    "sport": "hockey"
+  },
+  "Комо": {
+    "aliases": [
+      "Комо",
+      "Como"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+    "name_ru": "Комо",
+    "sport": "football"
+  },
+  "Кремонезе": {
+    "aliases": [
+      "Кремонезе",
+      "Cremonese"
+    ],
+    "logo_url": "",
+    "name_ru": "Кремонезе",
+    "sport": "football"
+  },
+  "Кристал Пэлас": {
+    "aliases": [
+      "Кристал Пэлас",
+      "Crystal Palace",
+      "C. Palace",
+      "C Palace"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "name_ru": "Кристал Пэлас",
+    "sport": "football"
+  },
+  "Кёльн": {
+    "aliases": [
+      "Кёльн",
+      "FC Cologne",
+      "Cologne",
+      "1. FC Köln",
+      "FC Koln",
+      "Koln"
+    ],
+    "logo_url": "",
+    "name_ru": "Кёльн",
+    "sport": "football"
+  },
+  "Лада": {
+    "aliases": [
+      "Лада",
+      "Лада Тольятти"
+    ],
+    "logo_url": "",
+    "name_ru": "Лада",
+    "sport": "hockey"
+  },
+  "Ланс": {
+    "aliases": [
+      "Ланс",
+      "Lens",
+      "RC Lens"
+    ],
+    "logo_url": "",
+    "name_ru": "Ланс",
+    "sport": "football"
+  },
+  "Лас-Пальмас": {
+    "aliases": [
+      "Лас-Пальмас",
+      "Las Palmas"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png",
+    "name_ru": "Лас-Пальмас",
+    "sport": "football"
+  },
+  "Лацио": {
+    "aliases": [
+      "Лацио",
+      "Lazio"
+    ],
+    "logo_url": "",
+    "name_ru": "Лацио",
+    "sport": "football"
+  },
+  "Ле-Ман": {
+    "aliases": [
+      "Ле-Ман",
+      "Le Mans FC",
+      "ле манс фк"
+    ],
+    "logo_url": "",
+    "name_ru": "Ле-Ман",
+    "sport": "football"
+  },
+  "Леванте": {
+    "aliases": [
+      "Леванте",
+      "Levante",
+      "Levante UD",
+      "Леванте Уд"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "name_ru": "Леванте",
+    "sport": "football"
+  },
+  "Леганес": {
+    "aliases": [
+      "Леганес",
+      "Leganes"
+    ],
+    "logo_url": "",
+    "name_ru": "Леганес",
+    "sport": "football"
+  },
+  "Лестер": {
+    "aliases": [
+      "Лестер",
+      "Leicester",
+      "Leicester City"
+    ],
+    "logo_url": "",
+    "name_ru": "Лестер",
+    "sport": "football"
+  },
+  "Лечче": {
+    "aliases": [
+      "Лечче",
+      "Lecce"
+    ],
+    "logo_url": "",
+    "name_ru": "Лечче",
+    "sport": "football"
+  },
+  "Ливерпуль": {
+    "aliases": [
+      "Ливерпуль",
+      "Liverpool",
+      "Liverpool FC"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "name_ru": "Ливерпуль",
+    "sport": "football"
+  },
+  "Лидс": {
+    "aliases": [
+      "Лидс",
+      "Leeds",
+      "Leeds United"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "name_ru": "Лидс",
+    "sport": "football"
+  },
+  "Лилль": {
+    "aliases": [
+      "Лилль",
+      "Lille",
+      "LOSC Lille"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+    "name_ru": "Лилль",
+    "sport": "football"
+  },
+  "Линкольн Сити": {
+    "aliases": [
+      "Линкольн Сити",
+      "Lincoln City"
+    ],
+    "logo_url": "",
+    "name_ru": "Линкольн Сити",
+    "sport": "football"
+  },
+  "Лион": {
+    "aliases": [
+      "Лион",
+      "Lyon",
+      "Olympique Lyonnais"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+    "name_ru": "Лион",
+    "sport": "football"
+  },
+  "Локомотив": {
+    "aliases": [
+      "Локомотив",
+      "Локомотив Ярославль"
+    ],
+    "logo_url": "",
+    "name_ru": "Локомотив",
+    "sport": "hockey"
+  },
+  "Лоренцо Музетти": {
+    "aliases": [
+      "Лоренцо Музетти",
+      "Lorenzo Musetti"
+    ],
+    "logo_url": "",
+    "name_ru": "Лоренцо Музетти",
+    "sport": "football"
+  },
+  "Лорьян": {
+    "aliases": [
+      "Лорьян",
+      "Lorient"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+    "name_ru": "Лорьян",
+    "sport": "football"
+  },
+  "Лос-Анджелес": {
+    "aliases": [
+      "Лос-Анджелес",
+      "LAK",
+      "Los Angeles Kings"
+    ],
+    "logo_url": "",
+    "name_ru": "Лос-Анджелес",
+    "sport": "hockey"
+  },
+  "Лос-Анджелес Кингз": {
+    "aliases": [
+      "Лос-Анджелес Кингз",
+      "LA",
+      "LAK",
+      "Los Angeles Kings"
+    ],
+    "logo_url": "",
+    "name_ru": "Лос-Анджелес Кингз",
+    "sport": "hockey"
+  },
+  "Лутон": {
+    "aliases": [
+      "Лутон",
+      "Luton"
+    ],
+    "logo_url": "",
+    "name_ru": "Лутон",
+    "sport": "football"
+  },
+  "Майнц": {
+    "aliases": [
+      "Майнц",
+      "Mainz",
+      "1. FSV Mainz 05",
+      "FSV Mainz 05",
+      "фсв маинз 05"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "name_ru": "Майнц",
+    "sport": "football"
+  },
+  "Малага": {
+    "aliases": [
+      "Малага",
+      "Malaga",
+      "Málaga",
+      "Málaga CF"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "name_ru": "Малага",
+    "sport": "football"
+  },
+  "Мальорка": {
+    "aliases": [
+      "Мальорка",
+      "Mallorca",
+      "RCD Mallorca"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/84.png",
+    "name_ru": "Мальорка",
+    "sport": "football"
+  },
+  "Манчестер Сити": {
+    "aliases": [
+      "Манчестер Сити",
+      "Man City",
+      "Manchester City"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "name_ru": "Манчестер Сити",
+    "sport": "football"
+  },
+  "Манчестер Юнайтед": {
+    "aliases": [
+      "Манчестер Юнайтед",
+      "Man Utd",
+      "Man United",
+      "Manchester United"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "name_ru": "Манчестер Юнайтед",
+    "sport": "football"
+  },
+  "Марсель": {
+    "aliases": [
+      "Марсель",
+      "Marseille",
+      "Olympique de Marseille"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+    "name_ru": "Марсель",
+    "sport": "football"
+  },
+  "Маттео Берреттини": {
+    "aliases": [
+      "Маттео Берреттини",
+      "Matteo Berrettini"
+    ],
+    "logo_url": "",
+    "name_ru": "Маттео Берреттини",
+    "sport": "football"
+  },
+  "Металлург Мг": {
+    "aliases": [
+      "Металлург Мг",
+      "Металлург Магнитогорск"
+    ],
+    "logo_url": "",
+    "name_ru": "Металлург Мг",
+    "sport": "hockey"
+  },
+  "Мец": {
+    "aliases": [
+      "Мец",
+      "Metz"
+    ],
+    "logo_url": "",
+    "name_ru": "Мец",
+    "sport": "football"
+  },
+  "Мидлсбро": {
+    "aliases": [
+      "Мидлсбро",
+      "Middlesbrough"
+    ],
+    "logo_url": "",
+    "name_ru": "Мидлсбро",
+    "sport": "football"
+  },
+  "Милан": {
+    "aliases": [
+      "Милан",
+      "AC Milan",
+      "Milan"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+    "name_ru": "Милан",
+    "sport": "football"
+  },
+  "Миллуолл": {
+    "aliases": [
+      "Миллуолл",
+      "Millwall"
+    ],
+    "logo_url": "",
+    "name_ru": "Миллуолл",
+    "sport": "football"
+  },
+  "Миннесота": {
+    "aliases": [
+      "Миннесота",
+      "MIN",
+      "Minnesota Wild"
+    ],
+    "logo_url": "",
+    "name_ru": "Миннесота",
+    "sport": "hockey"
+  },
+  "Монако": {
+    "aliases": [
+      "Монако",
+      "Monaco",
+      "AS Monaco"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+    "name_ru": "Монако",
+    "sport": "football"
+  },
+  "Монпелье": {
+    "aliases": [
+      "Монпелье",
+      "Montpellier"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
+    "name_ru": "Монпелье",
+    "sport": "football"
+  },
+  "Монреаль": {
+    "aliases": [
+      "Монреаль",
+      "MTL",
+      "Montreal Canadiens",
+      "Montréal Canadiens"
+    ],
+    "logo_url": "",
+    "name_ru": "Монреаль",
+    "sport": "hockey"
+  },
+  "Монца": {
+    "aliases": [
+      "Монца",
+      "Monza"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+    "name_ru": "Монца",
+    "sport": "football"
+  },
+  "НЕК Неймеген": {
+    "aliases": [
+      "НЕК Неймеген",
+      "NEC Nijmegen"
+    ],
+    "logo_url": "",
+    "name_ru": "НЕК Неймеген",
+    "sport": "football"
+  },
+  "Нант": {
+    "aliases": [
+      "Нант",
+      "Nantes"
+    ],
+    "logo_url": "",
+    "name_ru": "Нант",
+    "sport": "football"
+  },
+  "Наполи": {
+    "aliases": [
+      "Наполи",
+      "Napoli",
+      "SSC Napoli",
+      "Сск Наполи"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+    "name_ru": "Наполи",
+    "sport": "football"
+  },
+  "Нефтехимик": {
+    "aliases": [
+      "Нефтехимик",
+      "Нефтехимик Нижнекамск"
+    ],
+    "logo_url": "",
+    "name_ru": "Нефтехимик",
+    "sport": "hockey"
+  },
+  "Ницца": {
+    "aliases": [
+      "Ницца",
+      "Nice",
+      "OGC Nice"
+    ],
+    "logo_url": "",
+    "name_ru": "Ницца",
+    "sport": "football"
+  },
+  "Новак Джокович": {
+    "aliases": [
+      "Новак Джокович",
+      "Novak Djokovic"
+    ],
+    "logo_url": "",
+    "name_ru": "Новак Джокович",
+    "sport": "football"
+  },
+  "Норвич Сити": {
+    "aliases": [
+      "Норвич Сити",
+      "Norwich City"
+    ],
+    "logo_url": "",
+    "name_ru": "Норвич Сити",
+    "sport": "football"
+  },
+  "Ноттингем Форест": {
+    "aliases": [
+      "Ноттингем Форест",
+      "Nottm Forest",
+      "Nott'm Forest",
+      "Nottingham Forest"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "name_ru": "Ноттингем Форест",
+    "sport": "football"
+  },
+  "Нью-Джерси": {
+    "aliases": [
+      "Нью-Джерси",
+      "NJD",
+      "New Jersey Devils"
+    ],
+    "logo_url": "",
+    "name_ru": "Нью-Джерси",
+    "sport": "hockey"
+  },
+  "Нью-Джерси Девилз": {
+    "aliases": [
+      "Нью-Джерси Девилз",
+      "NJ",
+      "NJD",
+      "New Jersey Devils"
+    ],
+    "logo_url": "",
+    "name_ru": "Нью-Джерси Девилз",
+    "sport": "hockey"
+  },
+  "Нью-Йорк Айлендерс": {
+    "aliases": [
+      "Нью-Йорк Айлендерс",
+      "NYI",
+      "New York Islanders",
+      "нев ерк исландерс"
+    ],
+    "logo_url": "",
+    "name_ru": "Нью-Йорк Айлендерс",
+    "sport": "hockey"
+  },
+  "Нью-Йорк Рейнджерс": {
+    "aliases": [
+      "Нью-Йорк Рейнджерс",
+      "NYR",
+      "New York Rangers",
+      "нев ерк рангерс"
+    ],
+    "logo_url": "",
+    "name_ru": "Нью-Йорк Рейнджерс",
+    "sport": "hockey"
+  },
+  "Ньюкасл": {
+    "aliases": [
+      "Ньюкасл",
+      "Newcastle",
+      "Newcastle United"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "name_ru": "Ньюкасл",
+    "sport": "football"
+  },
+  "Нэшвилл": {
+    "aliases": [
+      "Нэшвилл",
+      "NSH",
+      "Nashville Predators"
+    ],
+    "logo_url": "",
+    "name_ru": "Нэшвилл",
+    "sport": "hockey"
+  },
+  "Осасуна": {
+    "aliases": [
+      "Осасуна",
+      "Osasuna",
+      "CA Osasuna"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "name_ru": "Осасуна",
+    "sport": "football"
+  },
+  "Осер": {
+    "aliases": [
+      "Осер",
+      "Auxerre"
+    ],
+    "logo_url": "",
+    "name_ru": "Осер",
+    "sport": "football"
+  },
+  "Оттава": {
+    "aliases": [
+      "Оттава",
+      "OTT",
+      "Ottawa Senators"
+    ],
+    "logo_url": "",
+    "name_ru": "Оттава",
+    "sport": "hockey"
+  },
+  "ПСВ": {
+    "aliases": [
+      "ПСВ",
+      "PSV"
+    ],
+    "logo_url": "",
+    "name_ru": "ПСВ",
+    "sport": "football"
+  },
+  "ПСВ Эйндховен": {
+    "aliases": [
+      "ПСВ Эйндховен",
+      "PSV",
+      "PSV Eindhoven",
+      "Псв Еиндховен"
+    ],
+    "logo_url": "",
+    "name_ru": "ПСВ Эйндховен",
+    "sport": "football"
+  },
+  "ПСЖ": {
+    "aliases": [
+      "ПСЖ",
+      "PSG",
+      "Paris Saint-Germain",
+      "Paris SG",
+      "Paris Saint Germain"
+    ],
+    "logo_url": "",
+    "name_ru": "ПСЖ",
+    "sport": "football"
+  },
+  "Павел Котов": {
+    "aliases": [
+      "Павел Котов",
+      "Pavel Kotov"
+    ],
+    "logo_url": "",
+    "name_ru": "Павел Котов",
+    "sport": "football"
+  },
+  "Падерборн": {
+    "aliases": [
+      "Падерборн",
+      "SC Paderborn",
+      "SC Paderborn 07",
+      "ск падерборн"
+    ],
+    "logo_url": "",
+    "name_ru": "Падерборн",
+    "sport": "football"
+  },
+  "Париж": {
+    "aliases": [
+      "Париж",
+      "Paris FC"
+    ],
+    "logo_url": "",
+    "name_ru": "Париж",
+    "sport": "football"
+  },
+  "Парма": {
+    "aliases": [
+      "Парма",
+      "Parma"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+    "name_ru": "Парма",
+    "sport": "football"
+  },
+  "Пиза": {
+    "aliases": [
+      "Пиза",
+      "Pisa"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
+    "name_ru": "Пиза",
+    "sport": "football"
+  },
+  "Питтсбург": {
+    "aliases": [
+      "Питтсбург",
+      "PIT",
+      "Pittsburgh Penguins"
+    ],
+    "logo_url": "",
+    "name_ru": "Питтсбург",
+    "sport": "hockey"
+  },
+  "Портсмут": {
+    "aliases": [
+      "Портсмут",
+      "Portsmouth"
+    ],
+    "logo_url": "",
+    "name_ru": "Портсмут",
+    "sport": "football"
+  },
+  "Порту": {
+    "aliases": [
+      "Порту",
+      "Porto"
+    ],
+    "logo_url": "",
+    "name_ru": "Порту",
+    "sport": "football"
+  },
+  "Престон Норт Энд": {
+    "aliases": [
+      "Престон Норт Энд",
+      "Preston North End"
+    ],
+    "logo_url": "",
+    "name_ru": "Престон Норт Энд",
+    "sport": "football"
+  },
+  "РБ Лейпциг": {
+    "aliases": [
+      "РБ Лейпциг",
+      "RB Leipzig"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "name_ru": "РБ Лейпциг",
+    "sport": "football"
+  },
+  "Райо Вальекано": {
+    "aliases": [
+      "Райо Вальекано",
+      "Rayo Vallecano",
+      "Rayo",
+      "Vallecano",
+      "Rayo Vallecano de Madrid"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "name_ru": "Райо Вальекано",
+    "sport": "football"
+  },
+  "Расинг": {
+    "aliases": [
+      "Расинг",
+      "Racing"
+    ],
+    "logo_url": "",
+    "name_ru": "Расинг",
+    "sport": "football"
+  },
+  "Расинг Сантандер": {
+    "aliases": [
+      "Расинг Сантандер",
+      "Real Racing Club",
+      "Real Racing Club de Santander",
+      "реал ракинг клуб де сантандер"
+    ],
+    "logo_url": "",
+    "name_ru": "Расинг Сантандер",
+    "sport": "football"
+  },
+  "Реал Мадрид": {
+    "aliases": [
+      "Реал Мадрид",
+      "Real Madrid"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "name_ru": "Реал Мадрид",
+    "sport": "football"
+  },
+  "Реал Овьедо": {
+    "aliases": [
+      "Реал Овьедо",
+      "Real Oviedo"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/92.png",
+    "name_ru": "Реал Овьедо",
+    "sport": "football"
+  },
+  "Реал Сосьедад": {
+    "aliases": [
+      "Реал Сосьедад",
+      "Real Sociedad",
+      "Sociedad"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "name_ru": "Реал Сосьедад",
+    "sport": "football"
+  },
+  "Реймс": {
+    "aliases": [
+      "Реймс",
+      "Reims"
+    ],
+    "logo_url": "",
+    "name_ru": "Реймс",
+    "sport": "football"
+  },
+  "Рейнджерс": {
+    "aliases": [
+      "Рейнджерс",
+      "NYR",
+      "New York Rangers",
+      "Rangers"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+    "name_ru": "Рейнджерс",
+    "sport": "hockey"
+  },
+  "Рексем": {
+    "aliases": [
+      "Рексем",
+      "Wrexham",
+      "Wrexham AFC"
+    ],
+    "logo_url": "",
+    "name_ru": "Рексем",
+    "sport": "football"
+  },
+  "Ренн": {
+    "aliases": [
+      "Ренн",
+      "Rennes",
+      "Stade Rennais"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+    "name_ru": "Ренн",
+    "sport": "football"
+  },
+  "Рома": {
+    "aliases": [
+      "Рома",
+      "AS Roma",
+      "Roma"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+    "name_ru": "Рома",
+    "sport": "football"
+  },
+  "Роман Сафиуллин": {
+    "aliases": [
+      "Роман Сафиуллин",
+      "Roman Safiullin"
+    ],
+    "logo_url": "",
+    "name_ru": "Роман Сафиуллин",
+    "sport": "football"
+  },
+  "СКА": {
+    "aliases": [
+      "СКА",
+      "СКА Санкт-Петербург",
+      "SKA"
+    ],
+    "logo_url": "",
+    "name_ru": "СКА",
+    "sport": "hockey"
+  },
+  "Салават Юлаев": {
+    "aliases": [
+      "Салават Юлаев",
+      "Салават Юлаев Уфа"
+    ],
+    "logo_url": "",
+    "name_ru": "Салават Юлаев",
+    "sport": "hockey"
+  },
+  "Салернитана": {
+    "aliases": [
+      "Салернитана",
+      "Salernitana"
+    ],
+    "logo_url": "",
+    "name_ru": "Салернитана",
+    "sport": "football"
+  },
+  "Сан-Хосе": {
+    "aliases": [
+      "Сан-Хосе",
+      "SJS",
+      "San Jose Sharks"
+    ],
+    "logo_url": "",
+    "name_ru": "Сан-Хосе",
+    "sport": "hockey"
+  },
+  "Сан-Хосе Шаркс": {
+    "aliases": [
+      "Сан-Хосе Шаркс",
+      "SJ",
+      "SJS",
+      "San Jose Sharks"
+    ],
+    "logo_url": "",
+    "name_ru": "Сан-Хосе Шаркс",
+    "sport": "hockey"
+  },
+  "Сандерленд": {
+    "aliases": [
+      "Сандерленд",
+      "Sunderland"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "name_ru": "Сандерленд",
+    "sport": "football"
+  },
+  "Санкт-Паули": {
+    "aliases": [
+      "Санкт-Паули",
+      "FC St. Pauli",
+      "St Pauli",
+      "St. Pauli"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/270.png",
+    "name_ru": "Санкт-Паули",
+    "sport": "football"
+  },
+  "Сассуоло": {
+    "aliases": [
+      "Сассуоло",
+      "Sassuolo"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+    "name_ru": "Сассуоло",
+    "sport": "football"
+  },
+  "Саутгемптон": {
+    "aliases": [
+      "Саутгемптон",
+      "Southampton"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
+    "name_ru": "Саутгемптон",
+    "sport": "football"
+  },
+  "Себастьян Корда": {
+    "aliases": [
+      "Себастьян Корда",
+      "Sebastian Korda"
+    ],
+    "logo_url": "",
+    "name_ru": "Себастьян Корда",
+    "sport": "football"
+  },
+  "Северсталь": {
+    "aliases": [
+      "Северсталь",
+      "Северсталь Череповец"
+    ],
+    "logo_url": "",
+    "name_ru": "Северсталь",
+    "sport": "hockey"
+  },
+  "Севилья": {
+    "aliases": [
+      "Севилья",
+      "Sevilla",
+      "Sevilla FC"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "name_ru": "Севилья",
+    "sport": "football"
+  },
+  "Селтик": {
+    "aliases": [
+      "Селтик",
+      "Celtic"
+    ],
+    "logo_url": "",
+    "name_ru": "Селтик",
+    "sport": "football"
+  },
+  "Сельта": {
+    "aliases": [
+      "Сельта",
+      "Celta Vigo",
+      "Celta"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+    "name_ru": "Сельта",
+    "sport": "football"
+  },
+  "Сент-Луис": {
+    "aliases": [
+      "Сент-Луис",
+      "STL",
+      "St Louis Blues",
+      "St. Louis Blues"
+    ],
+    "logo_url": "",
+    "name_ru": "Сент-Луис",
+    "sport": "hockey"
+  },
+  "Сент-Этьен": {
+    "aliases": [
+      "Сент-Этьен",
+      "St Etienne"
+    ],
+    "logo_url": "",
+    "name_ru": "Сент-Этьен",
+    "sport": "football"
+  },
+  "Сибирь": {
+    "aliases": [
+      "Сибирь",
+      "Сибирь Новосибирск"
+    ],
+    "logo_url": "",
+    "name_ru": "Сибирь",
+    "sport": "hockey"
+  },
+  "Сиэтл": {
+    "aliases": [
+      "Сиэтл",
+      "SEA",
+      "Seattle Kraken"
+    ],
+    "logo_url": "",
+    "name_ru": "Сиэтл",
+    "sport": "hockey"
+  },
+  "Сочи": {
+    "aliases": [
+      "Сочи",
+      "ХК Сочи"
+    ],
+    "logo_url": "",
+    "name_ru": "Сочи",
+    "sport": "hockey"
+  },
+  "Спарта Роттердам": {
+    "aliases": [
+      "Спарта Роттердам",
+      "Sparta Rotterdam"
+    ],
+    "logo_url": "",
+    "name_ru": "Спарта Роттердам",
+    "sport": "football"
+  },
+  "Спартак": {
+    "aliases": [
+      "Спартак",
+      "Спартак Москва",
+      "ХК Спартак"
+    ],
+    "logo_url": "",
+    "name_ru": "Спартак",
+    "sport": "hockey"
+  },
+  "Спортинг": {
+    "aliases": [
+      "Спортинг",
+      "Sporting CP"
+    ],
+    "logo_url": "",
+    "name_ru": "Спортинг",
+    "sport": "football"
+  },
+  "Спортинг Лиссабон": {
+    "aliases": [
+      "Спортинг Лиссабон",
+      "Спортинг",
+      "Sporting CP",
+      "Sporting Lisbon"
+    ],
+    "logo_url": "",
+    "name_ru": "Спортинг Лиссабон",
+    "sport": "football"
+  },
+  "Стефанос Циципас": {
+    "aliases": [
+      "Стефанос Циципас",
+      "Stefanos Tsitsipas"
+    ],
+    "logo_url": "",
+    "name_ru": "Стефанос Циципас",
+    "sport": "football"
+  },
+  "Сток Сити": {
+    "aliases": [
+      "Сток Сити",
+      "Stoke City"
+    ],
+    "logo_url": "",
+    "name_ru": "Сток Сити",
+    "sport": "football"
+  },
+  "Страсбур": {
+    "aliases": [
+      "Страсбур",
+      "Strasbourg"
+    ],
+    "logo_url": "",
+    "name_ru": "Страсбур",
+    "sport": "football"
+  },
+  "Суонси Сити": {
+    "aliases": [
+      "Суонси Сити",
+      "Swansea City"
+    ],
+    "logo_url": "",
+    "name_ru": "Суонси Сити",
+    "sport": "football"
+  },
+  "Тампа-Бэй": {
+    "aliases": [
+      "Тампа-Бэй",
+      "TBL",
+      "Tampa Bay Lightning"
+    ],
+    "logo_url": "",
+    "name_ru": "Тампа-Бэй",
+    "sport": "hockey"
+  },
+  "Тампа-Бэй Лайтнинг": {
+    "aliases": [
+      "Тампа-Бэй Лайтнинг",
+      "TB",
+      "TBL",
+      "Tampa Bay Lightning",
+      "тампа бай лигхтнинг",
+      "тампа баи лигхтнинг"
+    ],
+    "logo_url": "",
+    "name_ru": "Тампа-Бэй Лайтнинг",
+    "sport": "hockey"
+  },
+  "Твенте": {
+    "aliases": [
+      "Твенте",
+      "FC Twente"
+    ],
+    "logo_url": "",
+    "name_ru": "Твенте",
+    "sport": "football"
+  },
+  "Тейлор Фриц": {
+    "aliases": [
+      "Тейлор Фриц",
+      "Taylor Fritz"
+    ],
+    "logo_url": "",
+    "name_ru": "Тейлор Фриц",
+    "sport": "football"
+  },
+  "Телстар": {
+    "aliases": [
+      "Телстар",
+      "SC Telstar"
+    ],
+    "logo_url": "",
+    "name_ru": "Телстар",
+    "sport": "football"
+  },
+  "Томаш Махач": {
+    "aliases": [
+      "Томаш Махач",
+      "Tomas Machac"
+    ],
+    "logo_url": "",
+    "name_ru": "Томаш Махач",
+    "sport": "football"
+  },
+  "Томми Пол": {
+    "aliases": [
+      "Томми Пол",
+      "Tommy Paul"
+    ],
+    "logo_url": "",
+    "name_ru": "Томми Пол",
+    "sport": "football"
+  },
+  "Торино": {
+    "aliases": [
+      "Торино",
+      "Torino"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+    "name_ru": "Торино",
+    "sport": "football"
+  },
+  "Торонто": {
+    "aliases": [
+      "Торонто",
+      "TOR",
+      "Toronto Maple Leafs"
+    ],
+    "logo_url": "",
+    "name_ru": "Торонто",
+    "sport": "hockey"
+  },
+  "Торпедо": {
+    "aliases": [
+      "Торпедо",
+      "Торпедо Нижний Новгород"
+    ],
+    "logo_url": "",
+    "name_ru": "Торпедо",
+    "sport": "hockey"
+  },
+  "Тоттенхэм": {
+    "aliases": [
+      "Тоттенхэм",
+      "Tottenham",
+      "Spurs",
+      "Tottenham Hotspur"
+    ],
+    "logo_url": "",
+    "name_ru": "Тоттенхэм",
+    "sport": "football"
+  },
+  "Трактор": {
+    "aliases": [
+      "Трактор",
+      "Трактор Челябинск"
+    ],
+    "logo_url": "",
+    "name_ru": "Трактор",
+    "sport": "hockey"
+  },
+  "Труа": {
+    "aliases": [
+      "Труа",
+      "Troyes",
+      "тройес",
+      "троиес"
+    ],
+    "logo_url": "",
+    "name_ru": "Труа",
+    "sport": "football"
+  },
+  "Тулуза": {
+    "aliases": [
+      "Тулуза",
+      "Toulouse",
+      "Toulouse FC"
+    ],
+    "logo_url": "",
+    "name_ru": "Тулуза",
+    "sport": "football"
+  },
+  "Уго Умбер": {
+    "aliases": [
+      "Уго Умбер",
+      "Ugo Humbert"
+    ],
+    "logo_url": "",
+    "name_ru": "Уго Умбер",
+    "sport": "football"
+  },
+  "Удинезе": {
+    "aliases": [
+      "Удинезе",
+      "Udinese"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+    "name_ru": "Удинезе",
+    "sport": "football"
+  },
+  "Унион Берлин": {
+    "aliases": [
+      "Унион Берлин",
+      "Union Berlin",
+      "1. FC Union Berlin"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+    "name_ru": "Унион Берлин",
+    "sport": "football"
+  },
+  "Уотфорд": {
+    "aliases": [
+      "Уотфорд",
+      "Watford"
+    ],
+    "logo_url": "",
+    "name_ru": "Уотфорд",
+    "sport": "football"
+  },
+  "Утрехт": {
+    "aliases": [
+      "Утрехт",
+      "FC Utrecht"
+    ],
+    "logo_url": "",
+    "name_ru": "Утрехт",
+    "sport": "football"
+  },
+  "Фейеноорд": {
+    "aliases": [
+      "Фейеноорд",
+      "Feyenoord"
+    ],
+    "logo_url": "",
+    "name_ru": "Фейеноорд",
+    "sport": "football"
+  },
+  "Феликс Оже-Альяссим": {
+    "aliases": [
+      "Феликс Оже-Альяссим",
+      "Felix Auger-Aliassime"
+    ],
+    "logo_url": "",
+    "name_ru": "Феликс Оже-Альяссим",
+    "sport": "football"
+  },
+  "Фенербахче": {
+    "aliases": [
+      "Фенербахче",
+      "Fenerbahce"
+    ],
+    "logo_url": "",
+    "name_ru": "Фенербахче",
+    "sport": "football"
+  },
+  "Филадельфия": {
+    "aliases": [
+      "Филадельфия",
+      "PHI",
+      "Philadelphia Flyers"
+    ],
+    "logo_url": "",
+    "name_ru": "Филадельфия",
+    "sport": "hockey"
+  },
+  "Филадельфия Флайерз": {
+    "aliases": [
+      "Филадельфия Флайерз",
+      "PHI",
+      "Philadelphia Flyers",
+      "филаделфиа флйерс",
+      "филаделфиа флиерс"
+    ],
+    "logo_url": "",
+    "name_ru": "Филадельфия Флайерз",
+    "sport": "hockey"
+  },
+  "Фиорентина": {
+    "aliases": [
+      "Фиорентина",
+      "Fiorentina"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+    "name_ru": "Фиорентина",
+    "sport": "football"
+  },
+  "Флорида": {
+    "aliases": [
+      "Флорида",
+      "FLA",
+      "Florida Panthers"
+    ],
+    "logo_url": "",
+    "name_ru": "Флорида",
+    "sport": "hockey"
+  },
+  "Фортуна Ситтард": {
+    "aliases": [
+      "Фортуна Ситтард",
+      "Fortuna Sittard"
+    ],
+    "logo_url": "",
+    "name_ru": "Фортуна Ситтард",
+    "sport": "football"
+  },
+  "Фрайбург": {
+    "aliases": [
+      "Фрайбург",
+      "Freiburg",
+      "SC Freiburg"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+    "name_ru": "Фрайбург",
+    "sport": "football"
+  },
+  "Фрозиноне": {
+    "aliases": [
+      "Фрозиноне",
+      "Frosinone"
+    ],
+    "logo_url": "",
+    "name_ru": "Фрозиноне",
+    "sport": "football"
+  },
+  "Фрэнсис Тиафо": {
+    "aliases": [
+      "Фрэнсис Тиафо",
+      "Frances Tiafoe"
+    ],
+    "logo_url": "",
+    "name_ru": "Фрэнсис Тиафо",
+    "sport": "football"
+  },
+  "Фулхэм": {
+    "aliases": [
+      "Фулхэм",
+      "Fulham"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "name_ru": "Фулхэм",
+    "sport": "football"
+  },
+  "Хайденхайм": {
+    "aliases": [
+      "Хайденхайм",
+      "1. FC Heidenheim",
+      "Heidenheim"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/6418.png",
+    "name_ru": "Хайденхайм",
+    "sport": "football"
+  },
+  "Халл Сити": {
+    "aliases": [
+      "Халл Сити",
+      "Hull",
+      "Hull City"
+    ],
+    "logo_url": "",
+    "name_ru": "Халл Сити",
+    "sport": "football"
+  },
+  "Херенвен": {
+    "aliases": [
+      "Херенвен",
+      "SC Heerenveen"
+    ],
+    "logo_url": "",
+    "name_ru": "Херенвен",
+    "sport": "football"
+  },
+  "Хетафе": {
+    "aliases": [
+      "Хетафе",
+      "Getafe",
+      "Getafe CF"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+    "name_ru": "Хетафе",
+    "sport": "football"
+  },
+  "Хольгер Руне": {
+    "aliases": [
+      "Хольгер Руне",
+      "Holger Rune"
+    ],
+    "logo_url": "",
+    "name_ru": "Хольгер Руне",
+    "sport": "football"
+  },
+  "Хольштайн Киль": {
+    "aliases": [
+      "Хольштайн Киль",
+      "Holstein Kiel"
+    ],
+    "logo_url": "",
+    "name_ru": "Хольштайн Киль",
+    "sport": "football"
+  },
+  "Хоффенхайм": {
+    "aliases": [
+      "Хоффенхайм",
+      "Hoffenheim",
+      "TSG Hoffenheim"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "name_ru": "Хоффенхайм",
+    "sport": "football"
+  },
+  "Хуберт Хуркач": {
+    "aliases": [
+      "Хуберт Хуркач",
+      "Hubert Hurkacz"
+    ],
+    "logo_url": "",
+    "name_ru": "Хуберт Хуркач",
+    "sport": "football"
+  },
+  "ЦСКА": {
+    "aliases": [
+      "ЦСКА",
+      "ЦСКА Москва",
+      "CSKA"
+    ],
+    "logo_url": "",
+    "name_ru": "ЦСКА",
+    "sport": "hockey"
+  },
+  "Чарльтон Атлетик": {
+    "aliases": [
+      "Чарльтон Атлетик",
+      "Charlton Athletic"
+    ],
+    "logo_url": "",
+    "name_ru": "Чарльтон Атлетик",
+    "sport": "football"
+  },
+  "Челси": {
+    "aliases": [
+      "Челси",
+      "Chelsea"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "name_ru": "Челси",
+    "sport": "football"
+  },
+  "Чикаго": {
+    "aliases": [
+      "Чикаго",
+      "CHI",
+      "Chicago Blackhawks"
+    ],
+    "logo_url": "",
+    "name_ru": "Чикаго",
+    "sport": "hockey"
+  },
+  "Шальке 04": {
+    "aliases": [
+      "Шальке 04",
+      "Schalke",
+      "Schalke 04",
+      "FC Schalke 04",
+      "фк счалке 04",
+      "Фк Счалке 04"
+    ],
+    "logo_url": "",
+    "name_ru": "Шальке 04",
+    "sport": "football"
+  },
+  "Шанхай Дрэгонс": {
+    "aliases": [
+      "Шанхай Дрэгонс",
+      "Shanghai Dragons",
+      "Куньлунь Ред Стар"
+    ],
+    "logo_url": "",
+    "name_ru": "Шанхай Дрэгонс",
+    "sport": "hockey"
+  },
+  "Шеффилд Юнайтед": {
+    "aliases": [
+      "Шеффилд Юнайтед",
+      "Sheffield United"
+    ],
+    "logo_url": "",
+    "name_ru": "Шеффилд Юнайтед",
+    "sport": "football"
+  },
+  "Штутгарт": {
+    "aliases": [
+      "Штутгарт",
+      "Stuttgart",
+      "VfB Stuttgart"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "name_ru": "Штутгарт",
+    "sport": "football"
+  },
+  "Эвертон": {
+    "aliases": [
+      "Эвертон",
+      "Everton"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "name_ru": "Эвертон",
+    "sport": "football"
+  },
+  "Эдмонтон": {
+    "aliases": [
+      "Эдмонтон",
+      "EDM",
+      "Edmonton Oilers"
+    ],
+    "logo_url": "",
+    "name_ru": "Эдмонтон",
+    "sport": "hockey"
+  },
+  "Эксельсиор": {
+    "aliases": [
+      "Эксельсиор",
+      "Excelsior"
+    ],
+    "logo_url": "",
+    "name_ru": "Эксельсиор",
+    "sport": "football"
+  },
+  "Эльверсберг": {
+    "aliases": [
+      "Эльверсберг",
+      "Elversberg",
+      "Эльферсберг",
+      "SV 07 Elversberg"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+    "name_ru": "Эльверсберг",
+    "sport": "football"
+  },
+  "Эльче": {
+    "aliases": [
+      "Эльче",
+      "Elche",
+      "Elche CF",
+      "елче кф"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "name_ru": "Эльче",
+    "sport": "football"
+  },
+  "Эмполи": {
+    "aliases": [
+      "Эмполи",
+      "Empoli"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
+    "name_ru": "Эмполи",
+    "sport": "football"
+  },
+  "Эспаньол": {
+    "aliases": [
+      "Эспаньол",
+      "Espanyol",
+      "Espanol",
+      "RCD Espanyol"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+    "name_ru": "Эспаньол",
+    "sport": "football"
+  },
+  "Эшторил": {
+    "aliases": [
+      "Эшторил",
+      "Estoril",
+      "Estoril Praia"
+    ],
+    "logo_url": "",
+    "name_ru": "Эшторил",
+    "sport": "football"
+  },
+  "Ювентус": {
+    "aliases": [
+      "Ювентус",
+      "Juventus"
+    ],
+    "logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+    "name_ru": "Ювентус",
+    "sport": "football"
+  },
+  "Юта": {
+    "aliases": [
+      "Юта",
+      "UTA",
+      "Utah Hockey Club"
+    ],
+    "logo_url": "",
+    "name_ru": "Юта",
+    "sport": "hockey"
+  },
+  "Юта Маммот": {
+    "aliases": [
+      "Юта Маммот",
+      "UTA",
+      "Utah Mammoth",
+      "Utah Hockey Club"
+    ],
+    "logo_url": "",
+    "name_ru": "Юта Маммот",
+    "sport": "hockey"
+  },
+  "Янник Синнер": {
+    "aliases": [
+      "Янник Синнер",
+      "Jannik Sinner"
+    ],
+    "logo_url": "",
+    "name_ru": "Янник Синнер",
+    "sport": "football"
+  }
+}
